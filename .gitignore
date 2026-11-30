@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+
+# Корпуса и веса базовой модели в репозитории не хранятся — они воспроизводятся скриптами из research/.
+# Обученный LoRA-адаптер (19 МБ) и журнал обучения хранятся: с ними клон сразу работает.
+datasets/raw/
+datasets/processed/
+datasets/flores200/
+artifacts/models/*
+!artifacts/models/joint-lora/
+artifacts/models/joint-lora/last/
+artifacts/results/eval/
+artifacts/results/token_counts.npz
+trilingua-code.zip
+
+# локальное состояние приложения: база и ключ подписи токенов
+storage/
+logs/
+
+frontend/node_modules/
+frontend/dist/

@@ -1,0 +1,221 @@
+{
+  "beams": 4,
+  "testsets": [
+    "flores"
+  ],
+  "testset_titles": {
+    "flores": "FLORES-200 devtest (общий домен, 1012 предложений)",
+    "flores-dev": "FLORES-200 dev (валидационная часть)",
+    "indomain": "Отложенная часть корпуса (новости, выступления, энциклопедия)"
+  },
+  "signatures": {
+    "bleu": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "chrf++": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+    "ter": "nrefs:1|case:lc|tok:tercom|norm:no|punct:yes|asian:no|version:2.6.0"
+  },
+  "systems": {
+    "full": {
+      "flores": {
+        "ru-kk": {
+          "bleu": 14.73,
+          "chrf++": 44.89,
+          "ter": 75.0,
+          "n": 300,
+          "seconds": 75.7,
+          "sentences_per_sec": 4.0,
+          "output_tokens_per_sec": 139.3
+        },
+        "kk-ru": {
+          "bleu": 19.14,
+          "chrf++": 45.92,
+          "ter": 70.38,
+          "n": 300,
+          "seconds": 79.8,
+          "sentences_per_sec": 3.8,
+          "output_tokens_per_sec": 143.5
+        },
+        "en-kk": {
+          "bleu": 16.36,
+          "chrf++": 47.2,
+          "ter": 68.35,
+          "n": 300,
+          "seconds": 69.8,
+          "sentences_per_sec": 4.3,
+          "output_tokens_per_sec": 144.5
+        },
+        "kk-en": {
+          "bleu": 29.8,
+          "chrf++": 56.48,
+          "ter": 58.86,
+          "n": 300,
+          "seconds": 68.7,
+          "sentences_per_sec": 4.4,
+          "output_tokens_per_sec": 132.1
+        },
+        "ru-en": {
+          "bleu": 33.45,
+          "chrf++": 59.25,
+          "ter": 53.83,
+          "n": 300,
+          "seconds": 68.2,
+          "sentences_per_sec": 4.4,
+          "output_tokens_per_sec": 134.2
+        },
+        "en-ru": {
+          "bleu": 28.01,
+          "chrf++": 53.2,
+          "ter": 60.18,
+          "n": 300,
+          "seconds": 87.7,
+          "sentences_per_sec": 3.4,
+          "output_tokens_per_sec": 131.0
+        }
+      }
+    },
+    "base": {
+      "flores": {
+        "ru-kk": {
+          "bleu": 14.45,
+          "chrf++": 44.63,
+          "ter": 75.08,
+          "n": 300,
+          "seconds": 35.6,
+          "sentences_per_sec": 8.4,
+          "output_tokens_per_sec": 295.9
+        },
+        "kk-ru": {
+          "bleu": 19.21,
+          "chrf++": 46.0,
+          "ter": 70.25,
+          "n": 300,
+          "seconds": 32.2,
+          "sentences_per_sec": 9.3,
+          "output_tokens_per_sec": 355.0
+        },
+        "en-kk": {
+          "bleu": 16.37,
+          "chrf++": 46.94,
+          "ter": 68.79,
+          "n": 300,
+          "seconds": 28.0,
+          "sentences_per_sec": 10.7,
+          "output_tokens_per_sec": 360.3
+        },
+        "kk-en": {
+          "bleu": 30.21,
+          "chrf++": 56.71,
+          "ter": 58.31,
+          "n": 300,
+          "seconds": 27.6,
+          "sentences_per_sec": 10.9,
+          "output_tokens_per_sec": 328.7
+        },
+        "ru-en": {
+          "bleu": 33.3,
+          "chrf++": 59.08,
+          "ter": 54.08,
+          "n": 300,
+          "seconds": 26.4,
+          "sentences_per_sec": 11.4,
+          "output_tokens_per_sec": 346.5
+        },
+        "en-ru": {
+          "bleu": 27.84,
+          "chrf++": 53.09,
+          "ter": 60.29,
+          "n": 300,
+          "seconds": 31.1,
+          "sentences_per_sec": 9.6,
+          "output_tokens_per_sec": 369.0
+        }
+      }
+    }
+  },
+  "model": {
+    "model": "artifacts/models/nllb-ru-kk-en",
+    "adapter": null,
+    "device": "mps",
+    "half_precision": true,
+    "vocab_size": 55984,
+    "compact_vocab": true,
+    "base_parameters": 410046464,
+    "adapter_parameters": 0,
+    "variants": [
+      "base"
+    ],
+    "default_variant": "base",
+    "num_beams": 4,
+    "languages": [
+      "ru",
+      "kk",
+      "en"
+    ],
+    "load_seconds": 2.47
+  },
+  "significance": {
+    "full": {
+      "flores": {
+        "ru-kk": {
+          "bleu": {
+            "p_value": 0.0879,
+            "ci": 1.63
+          },
+          "chrf++": {
+            "p_value": 0.02,
+            "ci": 1.38
+          }
+        },
+        "kk-ru": {
+          "bleu": {
+            "p_value": 0.1768,
+            "ci": 1.66
+          },
+          "chrf++": {
+            "p_value": 0.1259,
+            "ci": 1.53
+          }
+        },
+        "en-kk": {
+          "bleu": {
+            "p_value": 0.3926,
+            "ci": 1.68
+          },
+          "chrf++": {
+            "p_value": 0.0579,
+            "ci": 1.49
+          }
+        },
+        "kk-en": {
+          "bleu": {
+            "p_value": 0.029,
+            "ci": 2.07
+          },
+          "chrf++": {
+            "p_value": 0.024,
+            "ci": 1.53
+          }
+        },
+        "ru-en": {
+          "bleu": {
+            "p_value": 0.1099,
+            "ci": 2.08
+          },
+          "chrf++": {
+            "p_value": 0.0619,
+            "ci": 1.46
+          }
+        },
+        "en-ru": {
+          "bleu": {
+            "p_value": 0.1159,
+            "ci": 2.13
+          },
+          "chrf++": {
+            "p_value": 0.1129,
+            "ci": 1.67
+          }
+        }
+      }
+    }
+  }
+}

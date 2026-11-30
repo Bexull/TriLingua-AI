@@ -1,0 +1,27 @@
+# Версии, на которых проект собран и проверен (Python 3.11–3.12).
+
+# --- модель и обучение
+torch==2.15.0
+transformers==5.24.1
+peft==0.22.0
+sentencepiece==0.2.3
+sacrebleu==2.6.0
+numpy
+pyyaml
+matplotlib
+
+# --- веб-приложение
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+sqlalchemy==2.1.9
+pydantic==2.14.4
+pydantic-settings==2.16.3
+pyjwt==2.15.1
+argon2-cffi==25.1.0
+
+# --- PostgreSQL (нужен только если история хранится в PostgreSQL, а не в SQLite)
+psycopg[binary]==3.3.9
+
+# --- тесты
+pytest==9.2.0
+httpx==0.29.0

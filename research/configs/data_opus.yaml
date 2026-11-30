@@ -1,0 +1,57 @@
+# Открытые параллельные корпуса OPUS (https://opus.nlpl.eu) для языковой триады RU / KK / EN.
+# Отобраны только корпуса с переводами, выполненными или проверенными людьми.
+# Намеренно НЕ используются: автоматически выровненные веб-корпуса (CCAligned, CCMatrix,
+# NLLB, WikiMatrix, XLEnt), субтитры OpenSubtitles и интерфейсные строки (KDE4, GNOME,
+# Ubuntu) — в казахской части они содержат слишком много шума.
+#
+# Пары записываются в алфавитном порядке кодов, как в OPUS.
+
+seed: 42
+
+corpora:
+  kk-ru:
+    - {name: wikimedia,       version: v20260327}
+    - {name: TED2020,         version: v1}
+    - {name: News-Commentary, version: v16}
+    - {name: QED,             version: v2.0a}
+    - {name: NeuLab-TedTalks, version: v1}
+    - {name: Tatoeba,         version: v2026-07-08}
+  en-kk:
+    - {name: wikimedia,       version: v20260327}
+    - {name: News-Commentary, version: v16}
+    - {name: TED2020,         version: v1}
+    - {name: WMT-News,        version: v2019}
+    - {name: QED,             version: v2.0a}
+    - {name: NeuLab-TedTalks, version: v1}
+    - {name: ELRC-5042-Kazakh_Legal_MT, version: v1}
+    - {name: Tatoeba,         version: v2026-07-08}
+  en-ru:
+    - {name: News-Commentary, version: v16}
+    - {name: TED2020,         version: v1}
+    - {name: WMT-News,        version: v2019}
+    - {name: Tatoeba,         version: v2026-07-08, max_pairs: 120000}
+    - {name: wikimedia,       version: v20260327,   max_pairs: 150000}
+
+# Высокоресурсная пара намеренно остаётся в несколько раз больше казахских:
+# именно этот дисбаланс и должно компенсировать температурное сэмплирование.
+max_pairs_per_language_pair:
+  en-ru: 400000
+
+filters:
+  min_chars: 3            # короче — не предложение
+  max_chars: 500
+  max_words: 80
+  max_length_ratio: 2.5   # отношение длин сторон в символах (для строк длиннее 20 символов)
+  min_script_share: 0.6   # доля букв «своей» письменности на каждой стороне
+  check_language: true    # сторона kk должна быть казахской, сторона ru — русской
+  check_numbers: true     # числа на обеих сторонах должны совпадать
+  drop_identical: true    # источник == перевод (непереведённые строки)
+
+split:
+  dev_share: 0.012
+  test_share: 0.02
+  max_dev_per_pair: 1000
+  max_test_per_pair: 2000
+
+flores200:
+  url: https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz

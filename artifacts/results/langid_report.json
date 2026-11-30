@@ -1,0 +1,124 @@
+{
+  "ngrams": 61838,
+  "train_sentences": {
+    "ru": 80000,
+    "kk": 80000
+  },
+  "tests": {
+    "полные предложения": {
+      "samples": {
+        "ru": 1012,
+        "kk": 1012,
+        "en": 1012
+      },
+      "ngram_model": {
+        "accuracy": 0.9997,
+        "per_language": {
+          "ru": 1.0,
+          "kk": 0.999,
+          "en": 1.0
+        }
+      },
+      "letters_heuristic": {
+        "accuracy": 0.9987,
+        "per_language": {
+          "ru": 1.0,
+          "kk": 0.996,
+          "en": 1.0
+        }
+      }
+    },
+    "первые 5 слов": {
+      "samples": {
+        "ru": 1011,
+        "kk": 1011,
+        "en": 1012
+      },
+      "ngram_model": {
+        "accuracy": 0.9977,
+        "per_language": {
+          "ru": 0.998,
+          "kk": 0.9951,
+          "en": 1.0
+        }
+      },
+      "letters_heuristic": {
+        "accuracy": 0.9858,
+        "per_language": {
+          "ru": 1.0,
+          "kk": 0.9575,
+          "en": 1.0
+        }
+      }
+    },
+    "первые 3 слов": {
+      "samples": {
+        "ru": 1012,
+        "kk": 1012,
+        "en": 1012
+      },
+      "ngram_model": {
+        "accuracy": 0.9934,
+        "per_language": {
+          "ru": 0.997,
+          "kk": 0.9832,
+          "en": 1.0
+        }
+      },
+      "letters_heuristic": {
+        "accuracy": 0.9773,
+        "per_language": {
+          "ru": 0.999,
+          "kk": 0.9328,
+          "en": 1.0
+        }
+      }
+    },
+    "первые 2 слов": {
+      "samples": {
+        "ru": 1012,
+        "kk": 1012,
+        "en": 1012
+      },
+      "ngram_model": {
+        "accuracy": 0.9816,
+        "per_language": {
+          "ru": 0.9881,
+          "kk": 0.9565,
+          "en": 1.0
+        }
+      },
+      "letters_heuristic": {
+        "accuracy": 0.9489,
+        "per_language": {
+          "ru": 0.998,
+          "kk": 0.8488,
+          "en": 1.0
+        }
+      }
+    },
+    "первое слово": {
+      "samples": {
+        "ru": 1012,
+        "kk": 1012,
+        "en": 1012
+      },
+      "ngram_model": {
+        "accuracy": 0.9381,
+        "per_language": {
+          "ru": 0.9595,
+          "kk": 0.8547,
+          "en": 1.0
+        }
+      },
+      "letters_heuristic": {
+        "accuracy": 0.8653,
+        "per_language": {
+          "ru": 0.996,
+          "kk": 0.5998,
+          "en": 1.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# PostgreSQL для истории переводов (необязательно: по умолчанию используется SQLite).
+#   docker compose up -d db
+# и в .env:
+#   TRILINGUA_DATABASE_URL=postgresql+psycopg://trilingua:change_me_local_only@localhost:5432/trilingua
+services:
+  db:
+    image: postgres:16
+    container_name: trilingua-postgres
+    environment:
+      POSTGRES_DB: trilingua
+      POSTGRES_USER: trilingua
+      POSTGRES_PASSWORD: change_me_local_only
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - trilingua_pg:/var/lib/postgresql/data
+volumes:
+  trilingua_pg:

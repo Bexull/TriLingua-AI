@@ -1,0 +1,95 @@
+{
+  "run_name": "joint-lora",
+  "model": "artifacts/models/nllb-ru-kk-en",
+  "device": "mps",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "torch": "2.15.0",
+  "steps": 4000,
+  "best_step": 1500,
+  "best_dev_score": 50.67020624462862,
+  "selection_metric": "chrF++",
+  "selection": "flores",
+  "trainable_parameters": 4718592,
+  "total_parameters": 414765056,
+  "train_sizes": {
+    "ru-kk": 68033,
+    "kk-ru": 68033,
+    "en-kk": 32915,
+    "kk-en": 32915,
+    "ru-en": 387204,
+    "en-ru": 387204
+  },
+  "examples_seen": {
+    "ru-en": 19775,
+    "en-ru": 20248,
+    "kk-ru": 12689,
+    "en-kk": 12072,
+    "ru-kk": 13799,
+    "kk-en": 11172
+  },
+  "epochs_completed": {},
+  "skipped_too_long": 291,
+  "skipped_non_finite": 0,
+  "skipped_out_of_memory": 0,
+  "training_minutes": 50.0,
+  "config": {
+    "run_name": "joint-lora",
+    "model": "artifacts/models/nllb-ru-kk-en",
+    "seed": 42,
+    "device": "auto",
+    "max_memory_gb": 8.0,
+    "output_dir": "artifacts/models",
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "dropout": 0.05,
+      "targets": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "out_proj"
+      ]
+    },
+    "data": {
+      "train": "datasets/processed/train.jsonl",
+      "bidirectional": true,
+      "dev": "datasets/processed/dev.jsonl",
+      "dev_bidirectional": true,
+      "flores_dev": true,
+      "selection": "flores",
+      "directions": null
+    },
+    "sampling": {
+      "strategy": "dynamic",
+      "temperature": 1.0,
+      "temperature_end": 5.0,
+      "warmup_steps": 1000,
+      "loss_gamma": 0.5
+    },
+    "optim": {
+      "lr": 0.0002,
+      "min_lr_ratio": 0.05,
+      "weight_decay": 0.01,
+      "warmup_steps": 300,
+      "max_steps": 4000,
+      "max_minutes": null,
+      "max_tokens": 800,
+      "max_sentences": 96,
+      "grad_accum": 1,
+      "max_len": 128,
+      "label_smoothing": 0.1,
+      "max_grad_norm": 1.0,
+      "fp16": true,
+      "bucket_examples": 3000,
+      "data_parallel": false
+    },
+    "eval": {
+      "every": 500,
+      "max_tokens": 1200,
+      "max_per_direction": 400,
+      "chrf_sentences": 150,
+      "chrf_beams": 1
+    },
+    "log_every": 50
+  }
+}

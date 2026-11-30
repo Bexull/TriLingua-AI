@@ -1,0 +1,97 @@
+# Словарь названий, имён и реалий: казахский <TAB> русский <TAB> английский <TAB> тип
+#
+# Типы:
+#   title  — название произведения: в переводе всегда в кавычках и ровно в таком написании
+#   person — имя и фамилия: модель склоняет его сама («труды Чокана Валиханова»)
+#   term   — реалия или устойчивое название
+#
+# Свои строки удобнее добавлять в файл storage/glossary.tsv того же формата:
+# он перечитывается на лету и не затирается при обновлении проекта.
+
+# --- произведения
+Абай жолы	Путь Абая	The Path of Abai	title
+Қара сөздер	Слова назидания	The Book of Words	title
+Қыз Жібек	Кыз Жибек	Kyz Zhibek	title
+Қозы Көрпеш – Баян сұлу	Козы Корпеш — Баян сулу	Kozy Korpesh – Bayan Sulu	title
+Қозы Көрпеш — Баян сұлу	Козы Корпеш — Баян сулу	Kozy Korpesh – Bayan Sulu	title
+Алпамыс батыр	Алпамыс батыр	Alpamys Batyr	title
+Қобыланды батыр	Кобланды батыр	Koblandy Batyr	title
+Ер Тарғын	Ер Таргын	Er Targyn	title
+Қан мен тер	Кровь и пот	Blood and Sweat	title
+Тар жол, тайғақ кешу	Тернистый путь	The Thorny Path	title
+
+# --- исторические и географические названия
+Ұлы Жібек жолы	Великий шёлковый путь	Great Silk Road	term
+Жібек жолы	Шёлковый путь	Silk Road	term
+Алтын Орда	Золотая Орда	Golden Horde	term
+Ақ Орда	Акорда	Akorda	term
+Алаш Орда	Алаш-Орда	Alash Orda	term
+Қазақ хандығы	Казахское ханство	Kazakh Khanate	term
+
+# --- люди
+Абай Құнанбайұлы	Абай Кунанбаев	Abai Kunanbayuly	person
+Абай Құнанбаев	Абай Кунанбаев	Abai Kunanbayev	person
+Шоқан Уәлиханов	Чокан Валиханов	Shokan Valikhanov	person
+Ыбырай Алтынсарин	Ибрай Алтынсарин	Ybyrai Altynsarin	person
+Ахмет Байтұрсынұлы	Ахмет Байтурсынов	Akhmet Baitursynuly	person
+Ахмет Байтұрсынов	Ахмет Байтурсынов	Akhmet Baitursynov	person
+Мұхтар Әуезов	Мухтар Ауэзов	Mukhtar Auezov	person
+Мағжан Жұмабаев	Магжан Жумабаев	Magzhan Zhumabayev	person
+Міржақып Дулатұлы	Миржакып Дулатов	Mirzhakyp Dulatuly	person
+Әлихан Бөкейхан	Алихан Букейханов	Alikhan Bokeikhan	person
+Шәкәрім Құдайбердіұлы	Шакарим Кудайбердиев	Shakarim Kudaiberdiuly	person
+Сәкен Сейфуллин	Сакен Сейфуллин	Saken Seifullin	person
+Ілияс Жансүгіров	Ильяс Джансугуров	Ilyas Zhansugurov	person
+Бейімбет Майлин	Беимбет Майлин	Beimbet Mailin	person
+Жамбыл Жабаев	Жамбыл Жабаев	Zhambyl Zhabayev	person
+Махамбет Өтемісұлы	Махамбет Утемисов	Makhambet Utemisov	person
+Исатай Тайманұлы	Исатай Тайманов	Isatai Taimanov	person
+Амангелді Иманов	Амангельды Иманов	Amangeldy Imanov	person
+Қаныш Сәтбаев	Каныш Сатпаев	Kanysh Satbayev	person
+Бауыржан Момышұлы	Бауыржан Момышулы	Bauyrzhan Momyshuly	person
+Әлия Молдағұлова	Алия Молдагулова	Aliya Moldagulova	person
+Мәншүк Мәметова	Маншук Маметова	Manshuk Mametova	person
+Тоқтар Әубәкіров	Токтар Аубакиров	Toktar Aubakirov	person
+Талғат Мұсабаев	Талгат Мусабаев	Talgat Musabayev	person
+Ілияс Есенберлин	Ильяс Есенберлин	Ilyas Yesenberlin	person
+Әбіш Кекілбаев	Абиш Кекилбаев	Abish Kekilbayev	person
+Олжас Сүлейменов	Олжас Сулейменов	Olzhas Suleimenov	person
+Мұқағали Мақатаев	Мукагали Макатаев	Mukagali Makatayev	person
+Құрманғазы Сағырбайұлы	Курмангазы Сагырбаев	Kurmangazy Sagyrbaiuly	person
+Дина Нұрпейісова	Дина Нурпеисова	Dina Nurpeisova	person
+Күләш Байсейітова	Куляш Байсеитова	Kulyash Baiseitova	person
+Роза Бағланова	Роза Багланова	Roza Baglanova	person
+Шәмші Қалдаяқов	Шамши Калдаяков	Shamshi Kaldayakov	person
+Димаш Құдайберген	Димаш Кудайберген	Dimash Kudaibergen	person
+Дінмұхамед Қонаев	Динмухамед Кунаев	Dinmukhamed Kunaev	person
+Нұрсұлтан Назарбаев	Нурсултан Назарбаев	Nursultan Nazarbayev	person
+Қасым-Жомарт Тоқаев	Касым-Жомарт Токаев	Kassym-Jomart Tokayev	person
+Қожа Ахмет Ясауи	Ходжа Ахмед Ясави	Khoja Ahmed Yasawi	person
+Әл-Фараби	аль-Фараби	Al-Farabi	person
+Абылай хан	Абылай-хан	Ablai Khan	person
+Кенесары хан	Кенесары-хан	Kenesary Khan	person
+Төле би	Толе би	Tole Bi	person
+Қазыбек би	Казыбек би	Kazybek Bi	person
+Әйтеке би	Айтеке би	Aiteke Bi	person
+
+# --- реалии (со строчной буквы; в начале предложения распознаются и с заглавной)
+домбыра	домбра	dombra	term
+қобыз	кобыз	kobyz	term
+бешбармақ	бешбармак	beshbarmak	term
+бауырсақ	баурсак	baursak	term
+қымыз	кумыс	kumis	term
+шұбат	шубат	shubat	term
+наурыз көже	наурыз-коже	nauryz kozhe	term
+киіз үй	юрта	yurt	term
+шаңырақ	шанырак	shanyrak	term
+жайлау	джайляу	zhailau	term
+айтыс	айтыс	aitys	term
+жырау	жырау	zhyrau	term
+көкпар	кокпар	kokpar	term
+бәйге	байга	baiga	term
+тоғызқұмалақ	тогызкумалак	togyzkumalak	term
+алтыбақан	алтыбакан	altybakan	term
+тұсаукесер	тусаукесер	tusaukeser	term
+беташар	беташар	betashar	term
+сәукеле	саукеле	saukele	term
+шапан	чапан	chapan	term

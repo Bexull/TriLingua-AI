@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="TriLingua — нейросетевой переводчик: русский, казахский, английский. Одна модель, шесть направлений." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>TriLingua — русский · қазақша · English</title>
+    <script>
+      // Тема применяется до первой отрисовки, чтобы страница не мигала.
+      try {
+        var saved = JSON.parse(localStorage.getItem("trilingua.settings") || "{}").theme;
+        var dark = saved === "dark" || (saved !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      } catch (e) {
+        document.documentElement.dataset.theme = "light";
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

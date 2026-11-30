@@ -1,0 +1,55 @@
+# Совместное дообучение на полном корпусе (≈2,5 млн примеров, шесть направлений)
+# в Kaggle Notebook с видеокартой Tesla T4.
+#
+# Перед запуском укажите пути к своим файлам в data.train и data.dev.
+# Формат файлов: CSV / TSV / JSONL / Parquet с колонками
+#   source_lang, target_lang, source_text, target_text   (языки: ru, kk, en)
+
+run_name: joint-lora
+model: artifacts/models/nllb-ru-kk-en   # собирается шагом build_compact_model
+seed: 42
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  targets: [q_proj, k_proj, v_proj, out_proj]
+
+data:
+  train: /kaggle/input/trilingua-corpus/train.csv
+  bidirectional: false        # в корпусе уже записаны все шесть направлений
+  # train_split: train        # если корпус лежит одним файлом с колонкой split
+  dev: /kaggle/input/trilingua-corpus/validation.csv
+  dev_bidirectional: false
+  # dev_split: validation
+  flores_dev: true
+  selection: flores           # лучшая контрольная точка выбирается по chrF++ на FLORES-200 dev
+
+sampling:
+  strategy: dynamic           # proportional | uniform | temperature | dynamic
+  temperature: 1.0
+  temperature_end: 5.0
+  warmup_steps: 5000
+  loss_gamma: 0.5
+
+optim:
+  lr: 2.0e-4
+  warmup_steps: 1000
+  max_steps: 40000            # ≈2 прохода по корпусу при ~120 предложениях в батче
+  max_minutes: 660            # остановиться до лимита сессии (12 ч) и сохранить состояние
+  max_tokens: 3000            # бюджет батча; если память позволяет (см. «память» в журнале) — увеличьте
+  max_sentences: 192
+  max_len: 160
+  label_smoothing: 0.1
+  max_grad_norm: 1.0
+  fp16: true                  # смешанная точность на CUDA
+  data_parallel: false        # true — задействовать обе T4 (режим не проверялся автором)
+
+eval:
+  every: 2000
+  max_tokens: 6000
+  max_per_direction: 500
+  chrf_sentences: 200         # предложений на направление для chrF++ на валидации
+  chrf_beams: 1
+
+log_every: 100

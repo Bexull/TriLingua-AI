@@ -1,0 +1,6 @@
+# Быстрая проверка работоспособности конвейера (1–2 минуты).
+run_name: smoke-test
+sampling: {strategy: dynamic, temperature: 1.0, temperature_end: 5.0, warmup_steps: 30, loss_gamma: 0.5}
+optim: {max_steps: 40, warmup_steps: 10, max_tokens: 800, max_len: 128}
+eval: {every: 20, max_tokens: 1200, max_per_direction: 60, chrf_sentences: 24, chrf_beams: 1}
+log_every: 10

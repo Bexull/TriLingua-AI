@@ -1,0 +1,397 @@
+{
+  "beams": 4,
+  "testsets": [
+    "flores",
+    "indomain"
+  ],
+  "testset_titles": {
+    "flores": "FLORES-200 devtest (общий домен, 1012 предложений)",
+    "flores-dev": "FLORES-200 dev (валидационная часть)",
+    "indomain": "Отложенная часть корпуса (новости, выступления, энциклопедия)"
+  },
+  "signatures": {
+    "bleu": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "chrf++": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0",
+    "ter": "nrefs:1|case:lc|tok:tercom|norm:no|punct:yes|asian:no|version:2.6.0"
+  },
+  "systems": {
+    "base": {
+      "flores": {
+        "ru-kk": {
+          "bleu": 14.22,
+          "chrf++": 44.22,
+          "ter": 76.23,
+          "n": 1012,
+          "seconds": 126.6,
+          "sentences_per_sec": 8.0,
+          "output_tokens_per_sec": 279.3
+        },
+        "kk-ru": {
+          "bleu": 18.35,
+          "chrf++": 44.69,
+          "ter": 71.19,
+          "n": 1012,
+          "seconds": 119.3,
+          "sentences_per_sec": 8.5,
+          "output_tokens_per_sec": 314.4
+        },
+        "en-kk": {
+          "bleu": 17.58,
+          "chrf++": 47.39,
+          "ter": 69.02,
+          "n": 1012,
+          "seconds": 92.2,
+          "sentences_per_sec": 11.0,
+          "output_tokens_per_sec": 361.3
+        },
+        "kk-en": {
+          "bleu": 31.24,
+          "chrf++": 55.78,
+          "ter": 56.44,
+          "n": 1012,
+          "seconds": 87.5,
+          "sentences_per_sec": 11.6,
+          "output_tokens_per_sec": 340.5
+        },
+        "ru-en": {
+          "bleu": 34.0,
+          "chrf++": 58.48,
+          "ter": 53.09,
+          "n": 1012,
+          "seconds": 84.9,
+          "sentences_per_sec": 11.9,
+          "output_tokens_per_sec": 358.9
+        },
+        "en-ru": {
+          "bleu": 27.34,
+          "chrf++": 52.35,
+          "ter": 60.73,
+          "n": 1012,
+          "seconds": 99.6,
+          "sentences_per_sec": 10.2,
+          "output_tokens_per_sec": 375.2
+        }
+      },
+      "indomain": {
+        "ru-kk": {
+          "bleu": 22.28,
+          "chrf++": 49.38,
+          "ter": 71.61,
+          "n": 500,
+          "seconds": 45.6,
+          "sentences_per_sec": 11.0,
+          "output_tokens_per_sec": 325.7
+        },
+        "kk-ru": {
+          "bleu": 25.81,
+          "chrf++": 50.82,
+          "ter": 67.24,
+          "n": 500,
+          "seconds": 47.5,
+          "sentences_per_sec": 10.5,
+          "output_tokens_per_sec": 329.7
+        },
+        "en-kk": {
+          "bleu": 13.87,
+          "chrf++": 41.0,
+          "ter": 80.89,
+          "n": 500,
+          "seconds": 50.5,
+          "sentences_per_sec": 9.9,
+          "output_tokens_per_sec": 273.7
+        },
+        "kk-en": {
+          "bleu": 24.55,
+          "chrf++": 47.24,
+          "ter": 71.85,
+          "n": 500,
+          "seconds": 43.5,
+          "sentences_per_sec": 11.5,
+          "output_tokens_per_sec": 288.9
+        },
+        "ru-en": {
+          "bleu": 33.78,
+          "chrf++": 55.8,
+          "ter": 55.9,
+          "n": 500,
+          "seconds": 39.3,
+          "sentences_per_sec": 12.7,
+          "output_tokens_per_sec": 333.8
+        },
+        "en-ru": {
+          "bleu": 27.75,
+          "chrf++": 51.83,
+          "ter": 64.05,
+          "n": 500,
+          "seconds": 49.6,
+          "sentences_per_sec": 10.1,
+          "output_tokens_per_sec": 327.0
+        }
+      }
+    },
+    "joint": {
+      "flores": {
+        "ru-kk": {
+          "bleu": 14.69,
+          "chrf++": 45.16,
+          "ter": 75.02,
+          "n": 1012,
+          "seconds": 113.6,
+          "sentences_per_sec": 8.9,
+          "output_tokens_per_sec": 312.4
+        },
+        "kk-ru": {
+          "bleu": 19.26,
+          "chrf++": 45.59,
+          "ter": 70.82,
+          "n": 1012,
+          "seconds": 122.0,
+          "sentences_per_sec": 8.3,
+          "output_tokens_per_sec": 312.8
+        },
+        "en-kk": {
+          "bleu": 19.48,
+          "chrf++": 49.88,
+          "ter": 66.5,
+          "n": 1012,
+          "seconds": 110.4,
+          "sentences_per_sec": 9.2,
+          "output_tokens_per_sec": 314.1
+        },
+        "kk-en": {
+          "bleu": 33.42,
+          "chrf++": 57.67,
+          "ter": 53.81,
+          "n": 1012,
+          "seconds": 99.3,
+          "sentences_per_sec": 10.2,
+          "output_tokens_per_sec": 304.2
+        },
+        "ru-en": {
+          "bleu": 34.11,
+          "chrf++": 59.35,
+          "ter": 52.48,
+          "n": 1012,
+          "seconds": 100.5,
+          "sentences_per_sec": 10.1,
+          "output_tokens_per_sec": 309.3
+        },
+        "en-ru": {
+          "bleu": 28.77,
+          "chrf++": 53.82,
+          "ter": 59.34,
+          "n": 1012,
+          "seconds": 113.0,
+          "sentences_per_sec": 9.0,
+          "output_tokens_per_sec": 344.3
+        }
+      },
+      "indomain": {
+        "ru-kk": {
+          "bleu": 22.7,
+          "chrf++": 49.84,
+          "ter": 71.26,
+          "n": 500,
+          "seconds": 53.7,
+          "sentences_per_sec": 9.3,
+          "output_tokens_per_sec": 276.8
+        },
+        "kk-ru": {
+          "bleu": 27.61,
+          "chrf++": 52.14,
+          "ter": 65.59,
+          "n": 500,
+          "seconds": 52.2,
+          "sentences_per_sec": 9.6,
+          "output_tokens_per_sec": 304.8
+        },
+        "en-kk": {
+          "bleu": 13.92,
+          "chrf++": 41.74,
+          "ter": 79.61,
+          "n": 500,
+          "seconds": 45.9,
+          "sentences_per_sec": 10.9,
+          "output_tokens_per_sec": 303.2
+        },
+        "kk-en": {
+          "bleu": 25.99,
+          "chrf++": 48.68,
+          "ter": 69.81,
+          "n": 500,
+          "seconds": 49.7,
+          "sentences_per_sec": 10.1,
+          "output_tokens_per_sec": 257.6
+        },
+        "ru-en": {
+          "bleu": 34.86,
+          "chrf++": 56.71,
+          "ter": 55.19,
+          "n": 500,
+          "seconds": 44.1,
+          "sentences_per_sec": 11.3,
+          "output_tokens_per_sec": 303.1
+        },
+        "en-ru": {
+          "bleu": 27.65,
+          "chrf++": 52.13,
+          "ter": 64.32,
+          "n": 500,
+          "seconds": 63.2,
+          "sentences_per_sec": 7.9,
+          "output_tokens_per_sec": 260.1
+        }
+      }
+    }
+  },
+  "model": {
+    "model": "artifacts/models/nllb-ru-kk-en",
+    "adapter": "artifacts/models/joint-lora/best",
+    "device": "mps",
+    "half_precision": true,
+    "vocab_size": 55984,
+    "compact_vocab": true,
+    "base_parameters": 410046464,
+    "adapter_parameters": 4718592,
+    "variants": [
+      "joint",
+      "base"
+    ],
+    "default_variant": "joint",
+    "num_beams": 4,
+    "languages": [
+      "ru",
+      "kk",
+      "en"
+    ],
+    "load_seconds": 2.86
+  },
+  "significance": {
+    "joint": {
+      "flores": {
+        "ru-kk": {
+          "bleu": {
+            "p_value": 0.017,
+            "ci": 0.87
+          },
+          "chrf++": {
+            "p_value": 0.001,
+            "ci": 0.67
+          }
+        },
+        "kk-ru": {
+          "bleu": {
+            "p_value": 0.001,
+            "ci": 1.05
+          },
+          "chrf++": {
+            "p_value": 0.001,
+            "ci": 0.8
+          }
+        },
+        "en-kk": {
+          "bleu": {
+            "p_value": 0.001,
+            "ci": 1.04
+          },
+          "chrf++": {
+            "p_value": 0.001,
+            "ci": 0.79
+          }
+        },
+        "kk-en": {
+          "bleu": {
+            "p_value": 0.001,
+            "ci": 1.09
+          },
+          "chrf++": {
+            "p_value": 0.001,
+            "ci": 0.81
+          }
+        },
+        "ru-en": {
+          "bleu": {
+            "p_value": 0.2358,
+            "ci": 1.0
+          },
+          "chrf++": {
+            "p_value": 0.001,
+            "ci": 0.77
+          }
+        },
+        "en-ru": {
+          "bleu": {
+            "p_value": 0.001,
+            "ci": 1.17
+          },
+          "chrf++": {
+            "p_value": 0.001,
+            "ci": 0.91
+          }
+        }
+      },
+      "indomain": {
+        "ru-kk": {
+          "bleu": {
+            "p_value": 0.1019,
+            "ci": 2.09
+          },
+          "chrf++": {
+            "p_value": 0.036,
+            "ci": 1.82
+          }
+        },
+        "kk-ru": {
+          "bleu": {
+            "p_value": 0.001,
+            "ci": 2.17
+          },
+          "chrf++": {
+            "p_value": 0.001,
+            "ci": 1.8
+          }
+        },
+        "en-kk": {
+          "bleu": {
+            "p_value": 0.3327,
+            "ci": 1.75
+          },
+          "chrf++": {
+            "p_value": 0.001,
+            "ci": 1.75
+          }
+        },
+        "kk-en": {
+          "bleu": {
+            "p_value": 0.001,
+            "ci": 1.97
+          },
+          "chrf++": {
+            "p_value": 0.001,
+            "ci": 1.81
+          }
+        },
+        "ru-en": {
+          "bleu": {
+            "p_value": 0.004,
+            "ci": 1.99
+          },
+          "chrf++": {
+            "p_value": 0.001,
+            "ci": 1.6
+          }
+        },
+        "en-ru": {
+          "bleu": {
+            "p_value": 0.2937,
+            "ci": 1.79
+          },
+          "chrf++": {
+            "p_value": 0.0719,
+            "ci": 1.56
+          }
+        }
+      }
+    }
+  }
+}
