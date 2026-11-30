@@ -9,6 +9,7 @@ sacrebleu==2.6.0
 numpy
 pyyaml
 matplotlib
+psutil                 # замер памяти в research/benchmark.py
 
 # --- веб-приложение
 fastapi==0.165.0
